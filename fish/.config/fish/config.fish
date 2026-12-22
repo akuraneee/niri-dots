@@ -3,7 +3,6 @@ fish_add_path -g ~/.local/bin ~/.spicetify
 if status is-interactive
     starship init fish | source
 
-    alias ls lsd
     alias z "cd .."
 
     # Monitor brightness over DDC (bus 2 — LG, bus 3 — Samsung)
